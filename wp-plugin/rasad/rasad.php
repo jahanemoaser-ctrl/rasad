@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Rasad Publisher
  * Description:       Receives translated articles from the Rasad workflow through a token-protected REST endpoint and creates posts (draft or published) with source attribution.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Rasad
@@ -13,7 +13,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('RASAD_VERSION', '0.1.0');
+define('RASAD_VERSION', '0.1.1');
 
 function rasad_token_is_valid($request) {
     $stored = (string) get_option('rasad_token', '');
@@ -145,6 +145,7 @@ add_action('rest_api_init', function () {
 });
 
 add_action('admin_menu', function () {
+    add_menu_page('Rasad', 'Rasad', 'manage_options', 'rasad', 'rasad_render_settings_page', 'dashicons-rss', 80);
     add_options_page('Rasad', 'Rasad', 'manage_options', 'rasad', 'rasad_render_settings_page');
 });
 

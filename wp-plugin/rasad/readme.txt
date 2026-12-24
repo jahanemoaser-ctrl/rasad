@@ -4,7 +4,7 @@ Tags: translation, automation, rest-api, publishing
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -31,6 +31,9 @@ Each post stores the original source URL and name as post meta (`_rasad_source_u
 4. Use the same token as `RASAD_WORDPRESS_TOKEN` in the Rasad workflow.
 
 == Changelog ==
+
+= 0.1.1 =
+* Add a top-level "Rasad" admin menu in addition to Settings → Rasad.
 
 = 0.1.0 =
 * Initial release.
